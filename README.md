@@ -7,3 +7,5 @@ Because the Arabic script does not properly support the Persian language, I feel
 The Persian language currently has **22 letters and 7 vowel sounds**. Part of this script originates from Old Persian Cuneiform characters, and the rest I have shaped myself with key priorities in mind: readability, ease of writing, ease of learning, and everyday usability.
 
 Building a new script to replace the Arabic script is a time-consuming project that requires extensive testing and revisions. I have been working on it for some time and will publish the progress and revised versions in updates to this repository.
+## Draft Sheet
+![Initial Persian Script Draft](draft-sheet.jpg)
